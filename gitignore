@@ -1,0 +1,9 @@
+# Eclipse build output
+bin/
+*.class
+
+# Eclipse local settings
+.metadata/
+
+# Driver jar (each computer downloads its own)
+*.jar
